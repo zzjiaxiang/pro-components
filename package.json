@@ -168,8 +168,8 @@
     "defaults"
   ],
   "dependencies": {
-    "@ant-design/cssinjs": "^2.1.2",
-    "@ant-design/cssinjs-utils": "2.1.2",
+    "@ant-design/cssinjs": "~2.2.1",
+    "@ant-design/cssinjs-utils": "2.1.3",
     "@ant-design/icons": "^6.3.4",
     "@ctrl/tinycolor": "^4.2.1",
     "@dnd-kit/core": "^6.3.1",
